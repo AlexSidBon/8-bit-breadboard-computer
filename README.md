@@ -22,8 +22,8 @@ Built and donated as an educational exhibit to the **Electronics Laboratory, Dep
 * **Instruction Set (16 Opcodes):** Supports `NOP`, `LDA`, `ADD`, `SUB`, `STA`, `LDI`, `JMP`, `JC`, `JZ`, `OUT`, and `HLT`.
 
 ## Documentation & Schematics
-* [Complete Hierarchical Circuit Schematics (PDF)](./schematics/8bit-computerCOLOR.pdf) – Full 12-page module schematics (Clock, ALU, Registers, RAM, MAR, PC, Control Logic, Output Display).
-* [Quick-Start & Technical Specifications Guide – Greek (PDF)](./docs/8bit_breadboard_computer_guide.pdf) – Operating instructions and subsystem overview prepared for the AUTH Physics Electronics Lab.
+* [Complete Hierarchical Circuit Schematics (PDF)](8bit-computerCOLOR.pdf) – Full 12-page module schematics (Clock, ALU, Registers, RAM, MAR, PC, Control Logic, Output Display).
+* [Quick-Start & Technical Specifications Guide – Greek (PDF)](8bit_breadboard_computer_guide.pdf) – Operating instructions and subsystem overview prepared for the AUTH Physics Electronics Lab.
 
 ## Author
 **Alexandros-Nikolaos Bondarenko-Sidiropoulos**  
